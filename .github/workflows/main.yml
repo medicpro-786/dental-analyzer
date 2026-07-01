@@ -197,7 +197,7 @@ jobs:
 
           Write-Host "Address: $env:TAILSCALE_IP"
 
-          Write-Host "Username: DAT"
+          Write-Host "Username: RDP"
 
           Write-Host "Password: $(echo $env:RDP_CREDS)"
 
@@ -214,4 +214,3 @@ jobs:
               Start-Sleep -Seconds 300
 
           }
-
